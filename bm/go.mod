@@ -5,7 +5,7 @@ go 1.26.11
 replace github.com/qor5/go-que => ../
 
 require (
-	github.com/jackc/pgx/v5 v5.12.0
+	github.com/jackc/pgx/v5 v5.13.0
 	github.com/qor5/go-que v0.0.0-00010101000000-000000000000
 	gopkg.in/yaml.v2 v2.3.0
 )
